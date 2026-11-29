@@ -1,0 +1,37 @@
+{
+  "n_inputs": 233,
+  "components_needed": {
+    "50%": 10,
+    "80%": 35,
+    "90%": 53,
+    "95%": 70,
+    "99%": 105
+  },
+  "top_loadings": {
+    "PC1": [
+      "missingindicator_wx_origin_temp_f",
+      "missingindicator_wx_origin_wx_freezing",
+      "missingindicator_wx_origin_vis_min_3h",
+      "missingindicator_wx_origin_snow_any_3h",
+      "missingindicator_wx_origin_precip_max_3h",
+      "missingindicator_wx_origin_thunder_any_3h"
+    ],
+    "PC2": [
+      "missingindicator_wx_dest_obs_age_min",
+      "missingindicator_wx_dest_ceiling_ft",
+      "missingindicator_wx_dest_thunder_any_3h",
+      "missingindicator_wx_dest_flight_cat_max_3h",
+      "missingindicator_wx_dest_snow_any_3h",
+      "missingindicator_wx_dest_wx_snow"
+    ],
+    "PC3": [
+      "hist_origin_hour_late_rate_28d",
+      "origin_late_known_n_120m",
+      "network_late_frac_obs_60m",
+      "origin_late_known_frac_120m",
+      "carrier_late_frac_obs_60m",
+      "origin_late_frac_obs_60m"
+    ]
+  },
+  "pc1_var": 0.10805856126546623
+}
