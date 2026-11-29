@@ -1,0 +1,709 @@
+{
+  "raw/bts/ontime_2025_01.zip": {
+    "bytes": 27108664,
+    "downloaded_utc": "2026-11-26T16:13:52+00:00",
+    "file": "raw/bts/ontime_2025_01.zip",
+    "sha256": "868387dcedaef1b8d8392e608e642219fde50d594c3cf2094aec858167629ccf",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_1.zip"
+  },
+  "raw/bts/ontime_2025_02.zip": {
+    "bytes": 25302583,
+    "downloaded_utc": "2026-11-26T16:14:19+00:00",
+    "file": "raw/bts/ontime_2025_02.zip",
+    "sha256": "12dc8dbdb3c8b3c20d4c00a8b188196ae202f781a8760871ae502a9c733d0ecd",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_2.zip"
+  },
+  "raw/bts/ontime_2025_03.zip": {
+    "bytes": 30544825,
+    "downloaded_utc": "2026-11-26T16:14:39+00:00",
+    "file": "raw/bts/ontime_2025_03.zip",
+    "sha256": "9c80fbc2112cdbf3f0613ec2001ba019b3ad75511cd69657080736e7eda9cef4",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_3.zip"
+  },
+  "raw/bts/ontime_2025_04.zip": {
+    "bytes": 29369186,
+    "downloaded_utc": "2026-11-26T16:15:52+00:00",
+    "file": "raw/bts/ontime_2025_04.zip",
+    "sha256": "f3718431e988e2afd53a1714dfca37f67355b6fc06b02eb506bffa39300d608c",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_4.zip"
+  },
+  "raw/bts/ontime_2025_05.zip": {
+    "bytes": 30830593,
+    "downloaded_utc": "2026-11-26T16:19:33+00:00",
+    "file": "raw/bts/ontime_2025_05.zip",
+    "sha256": "17c3419d7169b313b2bc8ddd3fd57e1e2d4d959c35f2da17f6a5610d4bac7d63",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_5.zip"
+  },
+  "raw/bts/ontime_2025_06.zip": {
+    "bytes": 31131411,
+    "downloaded_utc": "2026-11-26T16:20:18+00:00",
+    "file": "raw/bts/ontime_2025_06.zip",
+    "sha256": "087b75e4e059516ca1181e58955d062f341933adb2706e5b2404ed10c9ecbdc6",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_6.zip"
+  },
+  "raw/bts/ontime_2025_07.zip": {
+    "bytes": 32208704,
+    "downloaded_utc": "2026-11-26T16:19:54+00:00",
+    "file": "raw/bts/ontime_2025_07.zip",
+    "sha256": "74309a3a734d5104b4c212390c06eb3acacff15124b9cea49ba7d69a609a0d19",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_7.zip"
+  },
+  "raw/bts/ontime_2025_08.zip": {
+    "bytes": 30864245,
+    "downloaded_utc": "2026-11-26T16:20:23+00:00",
+    "file": "raw/bts/ontime_2025_08.zip",
+    "sha256": "405668b8a807266236a635efbc1e9364abfb756db1a5c895e45abc9c7b7684f1",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_8.zip"
+  },
+  "raw/bts/ontime_2025_09.zip": {
+    "bytes": 28151630,
+    "downloaded_utc": "2026-11-26T16:23:18+00:00",
+    "file": "raw/bts/ontime_2025_09.zip",
+    "sha256": "adc722b1c14944451b20ddcdbeec69bbc092310ab8044f758b8f4b82fde8d017",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_9.zip"
+  },
+  "raw/bts/ontime_2025_10.zip": {
+    "bytes": 30723803,
+    "downloaded_utc": "2026-11-26T16:23:28+00:00",
+    "file": "raw/bts/ontime_2025_10.zip",
+    "sha256": "05d14d3fd67fa3e04b97c4d6bc7386f4a6c1cda13d2506cf0e9f0a6c620ed111",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_10.zip"
+  },
+  "raw/bts/ontime_2025_11.zip": {
+    "bytes": 28847755,
+    "downloaded_utc": "2026-11-26T16:26:05+00:00",
+    "file": "raw/bts/ontime_2025_11.zip",
+    "sha256": "6d5b68eea3ebb25f3cb2843e701a6c809b5455301b3bbd7802a20d522ed770c8",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_11.zip"
+  },
+  "raw/bts/ontime_2025_12.zip": {
+    "bytes": 30337431,
+    "downloaded_utc": "2026-11-26T16:24:17+00:00",
+    "file": "raw/bts/ontime_2025_12.zip",
+    "sha256": "a2af96d186bc9997fef47382b8589198281c9a722286d88f30032af8ee7dcd0f",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_12.zip"
+  },
+  "raw/bts/ontime_2026_01.zip": {
+    "bytes": 27312195,
+    "downloaded_utc": "2026-11-27T00:05:13+00:00",
+    "file": "raw/bts/ontime_2026_01.zip",
+    "sha256": "9ff58f560519dbc8fbd1b8b9fd2a172ca46d0a9e80f1df4fd48891efca41e89c",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_1.zip"
+  },
+  "raw/bts/ontime_2026_02.zip": {
+    "bytes": 25811524,
+    "downloaded_utc": "2026-11-27T00:05:20+00:00",
+    "file": "raw/bts/ontime_2026_02.zip",
+    "sha256": "a18b6de822a63bb881b55983ef039bf02a7cac046e9624e5c1b19b470a5e05cb",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_2.zip"
+  },
+  "raw/bts/ontime_2026_03.zip": {
+    "bytes": 31150791,
+    "downloaded_utc": "2026-11-27T00:05:37+00:00",
+    "file": "raw/bts/ontime_2026_03.zip",
+    "sha256": "c0864d5dabd522517976e29bb81f0c094d114e3e0e40cd51bc5a238ae4292b9d",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_3.zip"
+  },
+  "raw/bts/ontime_2026_04.zip": {
+    "bytes": 30504623,
+    "downloaded_utc": "2026-11-27T00:05:29+00:00",
+    "file": "raw/bts/ontime_2026_04.zip",
+    "sha256": "70e685ffa6042e6c851c4f1e821d774dfe7318d3eb212ac5bfc6a53ea23f3cfb",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_4.zip"
+  },
+  "raw/bts/ontime_2026_05.zip": {
+    "bytes": 31716693,
+    "downloaded_utc": "2026-11-27T00:08:52+00:00",
+    "file": "raw/bts/ontime_2026_05.zip",
+    "sha256": "4e7b96999440afec8c92dd23bfbc68a5852e14d9a56c3d0d366f884542ea80b3",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_5.zip"
+  },
+  "raw/bts/ontime_2026_06.zip": {
+    "bytes": 31606062,
+    "downloaded_utc": "2026-11-27T00:09:24+00:00",
+    "file": "raw/bts/ontime_2026_06.zip",
+    "sha256": "acd9d03e223e079e54b77065015f0ce9b6de92f1f46148048600cc9813a47a6e",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_6.zip"
+  },
+  "raw/bts/ontime_2026_07.zip": {
+    "bytes": 33075361,
+    "downloaded_utc": "2026-11-27T00:09:27+00:00",
+    "file": "raw/bts/ontime_2026_07.zip",
+    "sha256": "61d657eb17f5b6f800ed2f05262a2223c5edf66fe7d9cfb3598c6664a34ed0b6",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_7.zip"
+  },
+  "raw/bts/ontime_2026_08.zip": {
+    "bytes": 32030583,
+    "downloaded_utc": "2026-11-27T00:09:37+00:00",
+    "file": "raw/bts/ontime_2026_08.zip",
+    "sha256": "203509350f574f81728ca51175a17360d0413aa990512f8e0c8f1342f5baf23a",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_8.zip"
+  },
+  "raw/bts/ontime_2026_09.zip": {
+    "bytes": 28110802,
+    "downloaded_utc": "2026-11-27T00:12:33+00:00",
+    "file": "raw/bts/ontime_2026_09.zip",
+    "sha256": "df860a15cf6fa004db86f9449bd17650492b10f0e3854a55acfcb517186f87b0",
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_9.zip"
+  },
+  "raw/weather/asos_ATL_2025.csv": {
+    "bytes": 877442,
+    "downloaded_utc": "2026-11-26T16:29:37+00:00",
+    "file": "raw/weather/asos_ATL_2025.csv",
+    "sha256": "2d8e957732b5148f48c055491250118db04c8e4951a3ff296ec76ac1f5020ce0",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ATL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_ATL_2026.csv": {
+    "bytes": 674084,
+    "downloaded_utc": "2026-11-27T00:15:30+00:00",
+    "file": "raw/weather/asos_ATL_2026.csv",
+    "sha256": "13da7e3854daaa8da2c63bb4f9fdd8c9fa21e48e6b429d4523b803e8caaccf44",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ATL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_AUS_2025.csv": {
+    "bytes": 823279,
+    "downloaded_utc": "2026-11-26T16:32:24+00:00",
+    "file": "raw/weather/asos_AUS_2025.csv",
+    "sha256": "e6417d73a89ca7b374161edbba6f1bdb85d420c502119d33ea5d2d632e0799f6",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=AUS&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_AUS_2026.csv": {
+    "bytes": 632249,
+    "downloaded_utc": "2026-11-27T00:17:59+00:00",
+    "file": "raw/weather/asos_AUS_2026.csv",
+    "sha256": "22c6305931489c63b47974ca3d06dafc74aff379076fd89636a5283898b6c15e",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=AUS&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_BNA_2025.csv": {
+    "bytes": 804637,
+    "downloaded_utc": "2026-11-26T16:31:46+00:00",
+    "file": "raw/weather/asos_BNA_2025.csv",
+    "sha256": "52ac9262a5091de5d3e2ccbb9c10060142698456fcc3df86085a84d189cf78f0",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=BNA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_BNA_2026.csv": {
+    "bytes": 596608,
+    "downloaded_utc": "2026-11-27T00:17:26+00:00",
+    "file": "raw/weather/asos_BNA_2026.csv",
+    "sha256": "2c6dc4d688d0783e21c07c256a7cf3649ae628fcf38941e527d5c5259c2cef96",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=BNA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_BOS_2025.csv": {
+    "bytes": 884891,
+    "downloaded_utc": "2026-11-26T16:30:39+00:00",
+    "file": "raw/weather/asos_BOS_2025.csv",
+    "sha256": "30f25effb7de56e298864b429e6d23d72bf9a3ad70229e55ffa81eff3f8f8968",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=BOS&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_BOS_2026.csv": {
+    "bytes": 662283,
+    "downloaded_utc": "2026-11-27T00:16:22+00:00",
+    "file": "raw/weather/asos_BOS_2026.csv",
+    "sha256": "a07d2dca046bd7699f114e8463c4ea2fd5c6f1c92b389de18ccd1537c1db9f65",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=BOS&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_BWI_2025.csv": {
+    "bytes": 865694,
+    "downloaded_utc": "2026-11-26T16:32:15+00:00",
+    "file": "raw/weather/asos_BWI_2025.csv",
+    "sha256": "d4cb50ff66aa5831d2ee1dbac818802e0382d7ad96fca4315b459faa49e65bb6",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=BWI&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_BWI_2026.csv": {
+    "bytes": 652949,
+    "downloaded_utc": "2026-11-27T00:17:52+00:00",
+    "file": "raw/weather/asos_BWI_2026.csv",
+    "sha256": "abf1bc3d9b59ac30a0e37aeece4c9c4164b7fdcf53c96a8728f328ca0dfaadb9",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=BWI&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_CLT_2025.csv": {
+    "bytes": 864349,
+    "downloaded_utc": "2026-11-26T16:29:44+00:00",
+    "file": "raw/weather/asos_CLT_2025.csv",
+    "sha256": "8054d65efa9cab388e46b791e3b9462c9cbcb667432b315c153182b57c97293f",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=CLT&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_CLT_2026.csv": {
+    "bytes": 647172,
+    "downloaded_utc": "2026-11-27T00:15:37+00:00",
+    "file": "raw/weather/asos_CLT_2026.csv",
+    "sha256": "c67d80a6b1fe6db78438d0631432910d8cd2dbaa994ed34676e257b25d0c4e7d",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=CLT&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_DAL_2025.csv": {
+    "bytes": 848761,
+    "downloaded_utc": "2026-11-26T16:32:54+00:00",
+    "file": "raw/weather/asos_DAL_2025.csv",
+    "sha256": "fb902cef885b7fecf03d1247583e3f2d0dc3ecef6541aa2f3839a5c83b4d54b6",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DAL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_DAL_2026.csv": {
+    "bytes": 635056,
+    "downloaded_utc": "2026-11-27T00:18:25+00:00",
+    "file": "raw/weather/asos_DAL_2026.csv",
+    "sha256": "fbe6a5b66341ddc60392d19e17542bbf464fcef00726937f1b027676e572c58a",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DAL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_DCA_2025.csv": {
+    "bytes": 905322,
+    "downloaded_utc": "2026-11-26T16:30:46+00:00",
+    "file": "raw/weather/asos_DCA_2025.csv",
+    "sha256": "019faeec43d643124917fd12a59533213a17d9430086c728144510ab63f78661",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DCA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_DCA_2026.csv": {
+    "bytes": 675628,
+    "downloaded_utc": "2026-11-27T00:16:29+00:00",
+    "file": "raw/weather/asos_DCA_2026.csv",
+    "sha256": "f77fd83bfffb148cd8764f0b72f83c2d5c15fcfd8f735fe8168940edac5c200b",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DCA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_DEN_2025.csv": {
+    "bytes": 893717,
+    "downloaded_utc": "2026-11-26T16:29:23+00:00",
+    "file": "raw/weather/asos_DEN_2025.csv",
+    "sha256": "defba0e1830fb7771753e98feb1e7fedd8fc4d5fa0bddba5ca51acf1ee976682",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DEN&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_DEN_2026.csv": {
+    "bytes": 656103,
+    "downloaded_utc": "2026-11-27T00:15:17+00:00",
+    "file": "raw/weather/asos_DEN_2026.csv",
+    "sha256": "9ee3de29c21e48b2da53d7bff5885a687daf3c78fdd73d0f6eb50706e411c57c",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DEN&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_DFW_2025.csv": {
+    "bytes": 824490,
+    "downloaded_utc": "2026-11-26T16:29:30+00:00",
+    "file": "raw/weather/asos_DFW_2025.csv",
+    "sha256": "39f4976352f8a7c6d50ef819f7fcc3368e731a8f2a212c99bf86b7804eb0c8af",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DFW&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_DFW_2026.csv": {
+    "bytes": 614218,
+    "downloaded_utc": "2026-11-27T00:15:23+00:00",
+    "file": "raw/weather/asos_DFW_2026.csv",
+    "sha256": "5fd5b59861fbb99c0e2e928ac8caa9e0034d7b43c0842a496b842346d96755c0",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DFW&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_DTW_2025.csv": {
+    "bytes": 968558,
+    "downloaded_utc": "2026-11-26T16:31:01+00:00",
+    "file": "raw/weather/asos_DTW_2025.csv",
+    "sha256": "2913acc60c931045811ed9bed464f53048dc0f865f080484ba995d1bc622c046",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DTW&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_DTW_2026.csv": {
+    "bytes": 752830,
+    "downloaded_utc": "2026-11-27T00:16:43+00:00",
+    "file": "raw/weather/asos_DTW_2026.csv",
+    "sha256": "f1f028e9329d5662d38a4f5c3183971df5ebfc817472770d653836dd94cf865b",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DTW&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_EWR_2025.csv": {
+    "bytes": 875593,
+    "downloaded_utc": "2026-11-26T16:31:08+00:00",
+    "file": "raw/weather/asos_EWR_2025.csv",
+    "sha256": "760cf632ce34f2dfb448490fc24df8ea835708fcdd749d260a599380844ab005",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=EWR&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_EWR_2026.csv": {
+    "bytes": 686152,
+    "downloaded_utc": "2026-11-27T00:16:49+00:00",
+    "file": "raw/weather/asos_EWR_2026.csv",
+    "sha256": "100a10738cf7fd786c63a8541db6a9358c3b38fee1247921d15e6264bcd66019",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=EWR&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_FLL_2025.csv": {
+    "bytes": 835869,
+    "downloaded_utc": "2026-11-26T16:32:31+00:00",
+    "file": "raw/weather/asos_FLL_2025.csv",
+    "sha256": "70e97e34f6e1b90a0b0a507e0f01d3aa9ff9f3d4fed23576c623e82436ae6cc7",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=FLL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_FLL_2026.csv": {
+    "bytes": 649386,
+    "downloaded_utc": "2026-11-27T00:18:06+00:00",
+    "file": "raw/weather/asos_FLL_2026.csv",
+    "sha256": "f336f34b2c6dbe12f421ebeff19c1842df8dc3f4dde3ef24c4a05848fb272874",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=FLL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_HNL_2025.csv": {
+    "bytes": 816813,
+    "downloaded_utc": "2026-11-26T16:35:52+00:00",
+    "file": "raw/weather/asos_HNL_2025.csv",
+    "sha256": "c6f7695545e08aba970d02e72a505c2dc318886a7c91d7c0f649bfa7800cc394",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=PHNL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_HNL_2026.csv": {
+    "bytes": 643313,
+    "downloaded_utc": "2026-11-27T00:18:49+00:00",
+    "file": "raw/weather/asos_HNL_2026.csv",
+    "sha256": "d403ac97383791d98e7b70902dac223e2bb5c335de57a5826d7261d9869d20f1",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=PHNL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_HOU_2025.csv": {
+    "bytes": 850771,
+    "downloaded_utc": "2026-11-26T16:33:33+00:00",
+    "file": "raw/weather/asos_HOU_2025.csv",
+    "sha256": "6840816d7110763420373fb105ebf578b87bb6e522752163ef823aafe530509f",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=HOU&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_HOU_2026.csv": {
+    "bytes": 644755,
+    "downloaded_utc": "2026-11-27T00:19:08+00:00",
+    "file": "raw/weather/asos_HOU_2026.csv",
+    "sha256": "1bb8805cb7c4ee4cd0d0e1bfabae565b884184a399500f93f631d56216aef5b3",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=HOU&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_IAD_2025.csv": {
+    "bytes": 835088,
+    "downloaded_utc": "2026-11-26T16:33:26+00:00",
+    "file": "raw/weather/asos_IAD_2025.csv",
+    "sha256": "9f3d640ebd3a612fbee70c1881ee3ba4c48f8d5789a15d0a8dbb8e97bcb0c968",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=IAD&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_IAD_2026.csv": {
+    "bytes": 627668,
+    "downloaded_utc": "2026-11-27T00:19:02+00:00",
+    "file": "raw/weather/asos_IAD_2026.csv",
+    "sha256": "071ec81f6cca9b499641ce0457d416b56b9f3e41445ed5b666ae47bf2d63612d",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=IAD&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_IAH_2025.csv": {
+    "bytes": 829947,
+    "downloaded_utc": "2026-11-26T16:31:16+00:00",
+    "file": "raw/weather/asos_IAH_2025.csv",
+    "sha256": "6f37cf1171215bd78be5b6fd05096a32b6e9eae0101aa4d349d5af456337ba00",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=IAH&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_IAH_2026.csv": {
+    "bytes": 639954,
+    "downloaded_utc": "2026-11-27T00:16:55+00:00",
+    "file": "raw/weather/asos_IAH_2026.csv",
+    "sha256": "9df3d9bc29a0241c7b6211a07f3a4da66f28dfd99ccfcd4d4a38fef06ac4e715",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=IAH&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_IND_2025.csv": {
+    "bytes": 898145,
+    "downloaded_utc": "2026-11-26T16:34:06+00:00",
+    "file": "raw/weather/asos_IND_2025.csv",
+    "sha256": "3a53045bff7748be67e5439c6588d818a7968b7909a0b8f02164117b79dba29c",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=IND&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_IND_2026.csv": {
+    "bytes": 695028,
+    "downloaded_utc": "2026-11-27T00:19:36+00:00",
+    "file": "raw/weather/asos_IND_2026.csv",
+    "sha256": "16648a1fcc1dd75e9fbe8804ebb2ebd4a6a5b766eff345a7f2a1d7aec8092098",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=IND&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_JFK_2025.csv": {
+    "bytes": 851474,
+    "downloaded_utc": "2026-11-26T16:31:53+00:00",
+    "file": "raw/weather/asos_JFK_2025.csv",
+    "sha256": "25df68a16e15fa96571008af9886ea72b7a1479dd93157894ab47e002f1cc269",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=JFK&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_JFK_2026.csv": {
+    "bytes": 638181,
+    "downloaded_utc": "2026-11-27T00:17:32+00:00",
+    "file": "raw/weather/asos_JFK_2026.csv",
+    "sha256": "5a35677de8ecd54be599d9dfd5f5991264221338173264f9821637f419ccd494",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=JFK&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_LAS_2025.csv": {
+    "bytes": 722085,
+    "downloaded_utc": "2026-11-26T16:30:08+00:00",
+    "file": "raw/weather/asos_LAS_2025.csv",
+    "sha256": "9b5ccce8d4bcccc5f113dff9b83b063b8b656f9e81f3fc74ad95f0b202bf33ee",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LAS&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_LAS_2026.csv": {
+    "bytes": 554755,
+    "downloaded_utc": "2026-11-27T00:15:55+00:00",
+    "file": "raw/weather/asos_LAS_2026.csv",
+    "sha256": "e2b06fa2580ca64074fd31b09fdef62f1b78ec3641eaa941366a6188decc56d4",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LAS&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_LAX_2025.csv": {
+    "bytes": 884658,
+    "downloaded_utc": "2026-11-26T16:30:01+00:00",
+    "file": "raw/weather/asos_LAX_2025.csv",
+    "sha256": "33acac9c82457efa8eb0297684389963506e1f89e82c8a99187ec851285e21cd",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LAX&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_LAX_2026.csv": {
+    "bytes": 638000,
+    "downloaded_utc": "2026-11-27T00:15:49+00:00",
+    "file": "raw/weather/asos_LAX_2026.csv",
+    "sha256": "dc1a0ad83ef3d93a16e84f873a8a6222145f3ec152298253f3761012f5609742",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LAX&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_LGA_2025.csv": {
+    "bytes": 884054,
+    "downloaded_utc": "2026-11-26T16:30:54+00:00",
+    "file": "raw/weather/asos_LGA_2025.csv",
+    "sha256": "ad8b984ced3a947c47fe80ce1b7a9889c10a55c4b6b2a6f0285fa6bde8a6a606",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LGA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_LGA_2026.csv": {
+    "bytes": 674908,
+    "downloaded_utc": "2026-11-27T00:16:36+00:00",
+    "file": "raw/weather/asos_LGA_2026.csv",
+    "sha256": "4e8766068d9f2708ba74bc0aa5603c230955b50838f49ca5e23597148b73e1b3",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LGA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MCI_2025.csv": {
+    "bytes": 817182,
+    "downloaded_utc": "2026-11-26T16:33:55+00:00",
+    "file": "raw/weather/asos_MCI_2025.csv",
+    "sha256": "b5452ad284358da26c5879b46f297b206cba881cc2a6c9edd8497a31a907ef85",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MCI&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MCI_2026.csv": {
+    "bytes": 634922,
+    "downloaded_utc": "2026-11-27T00:19:29+00:00",
+    "file": "raw/weather/asos_MCI_2026.csv",
+    "sha256": "a1260e6c7bd0bac11a4c633a030da762d5b2b6b63689227aa4c0d03e7539115b",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MCI&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MCO_2025.csv": {
+    "bytes": 855683,
+    "downloaded_utc": "2026-11-26T16:30:24+00:00",
+    "file": "raw/weather/asos_MCO_2025.csv",
+    "sha256": "9da818be405e3dda8d65c06c5783e6b4457b2d1259bee52dccb1e26b4ca4d670",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MCO&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MCO_2026.csv": {
+    "bytes": 638472,
+    "downloaded_utc": "2026-11-27T00:16:08+00:00",
+    "file": "raw/weather/asos_MCO_2026.csv",
+    "sha256": "2aea3e85b8ed7d1e905394e9692a555f046ebb9084bbf9647d42bb0c52fa2903",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MCO&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MDW_2025.csv": {
+    "bytes": 855745,
+    "downloaded_utc": "2026-11-26T16:32:46+00:00",
+    "file": "raw/weather/asos_MDW_2025.csv",
+    "sha256": "7b82da049031920892494c778357c4ded830966a632901d277ea3982850dfbab",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MDW&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MDW_2026.csv": {
+    "bytes": 671215,
+    "downloaded_utc": "2026-11-27T00:18:19+00:00",
+    "file": "raw/weather/asos_MDW_2026.csv",
+    "sha256": "7bc06ebd5d109c527b81b81dffadf521d5e5ca4afb8a91cb48da497d90e068e8",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MDW&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MIA_2025.csv": {
+    "bytes": 851595,
+    "downloaded_utc": "2026-11-26T16:31:38+00:00",
+    "file": "raw/weather/asos_MIA_2025.csv",
+    "sha256": "3f1123acbf564e317d01b03c60846fdffba9696375962631d7c876fe5312c694",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MIA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MIA_2026.csv": {
+    "bytes": 659214,
+    "downloaded_utc": "2026-11-27T00:17:18+00:00",
+    "file": "raw/weather/asos_MIA_2026.csv",
+    "sha256": "94f8e04e11f31da55a81c91c9dd50be70441c7aec7ff4183fdc168fc485b7c27",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MIA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MSP_2025.csv": {
+    "bytes": 864371,
+    "downloaded_utc": "2026-11-26T16:31:31+00:00",
+    "file": "raw/weather/asos_MSP_2025.csv",
+    "sha256": "a8b936f6b40035cd0d41068cc1a47491101ab226b0879d4a6c650b9768b02ca8",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MSP&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MSP_2026.csv": {
+    "bytes": 667871,
+    "downloaded_utc": "2026-11-27T00:17:10+00:00",
+    "file": "raw/weather/asos_MSP_2026.csv",
+    "sha256": "1a4038fcb3dfe852dac01d6579a852c22a254b8109bbf203ddc327d46ed10dc3",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MSP&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MSY_2025.csv": {
+    "bytes": 874724,
+    "downloaded_utc": "2026-11-26T16:33:48+00:00",
+    "file": "raw/weather/asos_MSY_2025.csv",
+    "sha256": "b240f54c004b606a39c7dde65e759a45d3dce41ee1a7632218e2c2acb6d1adf9",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MSY&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_MSY_2026.csv": {
+    "bytes": 667271,
+    "downloaded_utc": "2026-11-27T00:19:22+00:00",
+    "file": "raw/weather/asos_MSY_2026.csv",
+    "sha256": "daf797ae6db374e05853445d97a19184432235e8f5a6b35b92ef13814edee3ec",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MSY&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_ORD_2025.csv": {
+    "bytes": 907077,
+    "downloaded_utc": "2026-11-26T16:29:17+00:00",
+    "file": "raw/weather/asos_ORD_2025.csv",
+    "sha256": "9038cf04bf70ceae5a4387901f4160f3415af0ac3db1d6ca287411a27f380dea",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ORD&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_ORD_2026.csv": {
+    "bytes": 731732,
+    "downloaded_utc": "2026-11-27T00:15:11+00:00",
+    "file": "raw/weather/asos_ORD_2026.csv",
+    "sha256": "4ef0a59c8073c1a5af2bc43ca6177a0e9c1634a4b3b3395e36e51ab2954b5175",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ORD&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_PDX_2025.csv": {
+    "bytes": 868386,
+    "downloaded_utc": "2026-11-26T16:33:09+00:00",
+    "file": "raw/weather/asos_PDX_2025.csv",
+    "sha256": "fd27eabc6311310d42a904dc78dc346dbcbc0d61280af3a9a5755b3ba8c56ba7",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=PDX&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_PDX_2026.csv": {
+    "bytes": 609914,
+    "downloaded_utc": "2026-11-27T00:18:42+00:00",
+    "file": "raw/weather/asos_PDX_2026.csv",
+    "sha256": "06cd885570959ab65516328513bc8f93719ede292a92c1d3558cc208668ac7dc",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=PDX&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_PHL_2025.csv": {
+    "bytes": 973300,
+    "downloaded_utc": "2026-11-26T16:32:01+00:00",
+    "file": "raw/weather/asos_PHL_2025.csv",
+    "sha256": "1de4143ce9e3e47a787893ce6c1dbd3433560d8b8ab2269cdc52f70b55feb906",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=PHL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_PHL_2026.csv": {
+    "bytes": 737992,
+    "downloaded_utc": "2026-11-27T00:17:39+00:00",
+    "file": "raw/weather/asos_PHL_2026.csv",
+    "sha256": "d9160f3bc10b02e7ef7467e0e40f5803473759b66eb06ea4a3514de51195e840",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=PHL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_PHX_2025.csv": {
+    "bytes": 741991,
+    "downloaded_utc": "2026-11-26T16:29:51+00:00",
+    "file": "raw/weather/asos_PHX_2025.csv",
+    "sha256": "574577abaa082289b1f96a1d8b93fd8a8efc8f214d31b6de2d1a62b0aba1d6ff",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=PHX&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_PHX_2026.csv": {
+    "bytes": 580663,
+    "downloaded_utc": "2026-11-27T00:15:43+00:00",
+    "file": "raw/weather/asos_PHX_2026.csv",
+    "sha256": "9a56d257b9bf884b617a9822f5b25ef540aa513e913544573ee01c4372660d65",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=PHX&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_RDU_2025.csv": {
+    "bytes": 848078,
+    "downloaded_utc": "2026-11-26T16:33:41+00:00",
+    "file": "raw/weather/asos_RDU_2025.csv",
+    "sha256": "06b5c8cb87d8347d4b910f4e8bccb804462b7193e18a586413fdf6f26eb15bd1",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=RDU&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_RDU_2026.csv": {
+    "bytes": 623767,
+    "downloaded_utc": "2026-11-27T00:19:16+00:00",
+    "file": "raw/weather/asos_RDU_2026.csv",
+    "sha256": "955cabdd4c8a1be6a352ebf99cae38cc80ccb9b49a936a0de2fd37083a9e2c29",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=RDU&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_SAN_2025.csv": {
+    "bytes": 921154,
+    "downloaded_utc": "2026-11-26T16:32:08+00:00",
+    "file": "raw/weather/asos_SAN_2025.csv",
+    "sha256": "6203d3e1cee2addd00c19f26548e82e651da5b3594f6f6f58a3192a1343554a2",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SAN&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_SAN_2026.csv": {
+    "bytes": 657095,
+    "downloaded_utc": "2026-11-27T00:17:46+00:00",
+    "file": "raw/weather/asos_SAN_2026.csv",
+    "sha256": "e2c358989203869519220396f2bef082dd8a008abaf5ab067be9a7cf4dc1fe96",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SAN&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_SEA_2025.csv": {
+    "bytes": 904466,
+    "downloaded_utc": "2026-11-26T16:30:17+00:00",
+    "file": "raw/weather/asos_SEA_2025.csv",
+    "sha256": "1e19988a90c2714987e21ef5e9e334c4938ef2d185733901825ac2fd15e58088",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SEA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_SEA_2026.csv": {
+    "bytes": 671590,
+    "downloaded_utc": "2026-11-27T00:16:02+00:00",
+    "file": "raw/weather/asos_SEA_2026.csv",
+    "sha256": "035807cb02171958bc5c44a6bfdbdc8f75755f9ecbfbe4fc94847c642f745ca3",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SEA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_SFO_2025.csv": {
+    "bytes": 849836,
+    "downloaded_utc": "2026-11-26T16:30:32+00:00",
+    "file": "raw/weather/asos_SFO_2025.csv",
+    "sha256": "00f2b6ac0a44a10eaf0f1e2ce1cb0451a02c6dafed5fa418ed9ab1594cb385ee",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SFO&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_SFO_2026.csv": {
+    "bytes": 619524,
+    "downloaded_utc": "2026-11-27T00:16:15+00:00",
+    "file": "raw/weather/asos_SFO_2026.csv",
+    "sha256": "cf84217177b85a05af1da9e79cc004c61cf7673d174a96d7bb50e0b2c67c1199",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SFO&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_SLC_2025.csv": {
+    "bytes": 826897,
+    "downloaded_utc": "2026-11-26T16:31:23+00:00",
+    "file": "raw/weather/asos_SLC_2025.csv",
+    "sha256": "8e9e2015763456cc0ea0a11c90ada29b8b5f47d54574ccdcf46a5df9ea6ff235",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SLC&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_SLC_2026.csv": {
+    "bytes": 614303,
+    "downloaded_utc": "2026-11-27T00:17:03+00:00",
+    "file": "raw/weather/asos_SLC_2026.csv",
+    "sha256": "0195d47d87966ca0e2d0523cead446df1ceabd3b3dde2a2725def9f8b9c4e44d",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SLC&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_SMF_2025.csv": {
+    "bytes": 722809,
+    "downloaded_utc": "2026-11-26T16:33:18+00:00",
+    "file": "raw/weather/asos_SMF_2025.csv",
+    "sha256": "95d18aeaccc371d96d7e367c9ad3056204c1fc4ff18ca56f16af7687adabec8b",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SMF&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_SMF_2026.csv": {
+    "bytes": 537691,
+    "downloaded_utc": "2026-11-27T00:18:55+00:00",
+    "file": "raw/weather/asos_SMF_2026.csv",
+    "sha256": "398432f61610ead307dbacc6c4fff91e11c618cb3f48077e4c972542261d063d",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SMF&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_STL_2025.csv": {
+    "bytes": 900355,
+    "downloaded_utc": "2026-11-26T16:33:01+00:00",
+    "file": "raw/weather/asos_STL_2025.csv",
+    "sha256": "5b626f2fe53035854d718a98bc72076ee8a4c7380243fffff8e42fdc5e857566",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=STL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_STL_2026.csv": {
+    "bytes": 670685,
+    "downloaded_utc": "2026-11-27T00:18:34+00:00",
+    "file": "raw/weather/asos_STL_2026.csv",
+    "sha256": "bda6e89bf7b04433001cac2eac597110e2196bc254291a3dfd138b442ebeba79",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=STL&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_TPA_2025.csv": {
+    "bytes": 868772,
+    "downloaded_utc": "2026-11-26T16:32:39+00:00",
+    "file": "raw/weather/asos_TPA_2025.csv",
+    "sha256": "8ad5bb65a254a8e7f593ec1222652b60d58e3556cde44f0a9c7531faf43495f3",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=TPA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2024&month1=12&day1=25&year2=2026&month2=1&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  },
+  "raw/weather/asos_TPA_2026.csv": {
+    "bytes": 680185,
+    "downloaded_utc": "2026-11-27T00:18:12+00:00",
+    "file": "raw/weather/asos_TPA_2026.csv",
+    "sha256": "fa3c06f7c67f43ba6b54510a0d58c6824c06dfb371d20b775605df2eff4a58bd",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=TPA&data=tmpf&data=dwpf&data=sknt&data=gust&data=vsby&data=skyc1&data=skyl1&data=skyc2&data=skyl2&data=skyc3&data=skyl3&data=wxcodes&data=p01i&data=alti&year1=2025&month1=12&day1=25&year2=2026&month2=10&day2=2&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=empty&trace=0.0001&direct=no&report_type=3&report_type=4"
+  }
+}
