@@ -1,0 +1,13 @@
+step,rows_affected,rows_remaining,action,reason
+raw rows (monthly files),12300617,12300617.0,load,all reporting-carrier flights
+duplicate scheduled legs,0,12300617.0,drop,same date/carrier/flight/route/CRS time
+invalid/missing scheduled departure,0,12300617.0,drop,cannot define T or target
+airport without time zone,0,12300617.0,drop,cannot convert to UTC []
+tz validation: sched arr clock mismatch (>1 min),380,,flag,sched-arr times of these rows set NaN
+DepTime vs CRSDepTime+DepDelay inconsistent,66,,flag,excluded from target population
+not cancelled but missing DepDelay,0,,flag,no observed departure; excluded from target population
+cancelled flights,211665,,exclude from target,no departure exists (assignment rule); kept in published schedule
+diverted flights,37010,,keep in target,left the gate; departure delay well-defined
+departure delay >= 10 h (extreme),19214,,keep,genuine long delays; target is binary
+departure >= 60 min early,7,,keep (inspected),rare schedule changes; LATE=0
+target-eligible flights (national),12088886,,keep,LATE defined
