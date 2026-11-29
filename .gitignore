@@ -1,0 +1,39 @@
+# environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# data (large; reproducible via scripts) - keep READMEs and the download manifest
+data/raw/bts/*
+data/raw/weather/*
+data/processed/*
+!data/**/README.md
+!data/raw/meta/download_manifest.json
+
+# fitted models and bulky experiment artefacts
+outputs/models/*
+outputs/experiments/predictions/
+outputs/logs/*
+!outputs/logs/final_test.log
+!outputs/logs/final_test_attempt1_crashed.log
+!outputs/logs/verify.log
+*.joblib
+*.part
+catboost_info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# reproduction bookkeeping
+outputs/reproduction_started.txt
+outputs/tables/reproduction_check.csv
+run_log*.txt
+
+# files shared privately with the team (not part of the repository)
+share/
