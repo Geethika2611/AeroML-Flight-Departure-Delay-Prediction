@@ -1,0 +1,18 @@
+{
+  "model": "lightgbm",
+  "threshold": 0.30999999999999994,
+  "rule": "maximise F1 on pooled validation predictions (Aug-Nov)",
+  "transfer_experiment": {
+    "threshold_from_F1_F3": 0.30999999999999994,
+    "F4_f1_at_transferred": 0.6220650151121202,
+    "F4_f1_oracle": 0.6220650151121202,
+    "F4_oracle_threshold": 0.30999999999999994
+  },
+  "cost_optimal_thresholds": {
+    "1": 0.5099999999999999,
+    "2": 0.33999999999999997,
+    "3": 0.24999999999999994,
+    "5": 0.16999999999999998,
+    "10": 0.09
+  }
+}
