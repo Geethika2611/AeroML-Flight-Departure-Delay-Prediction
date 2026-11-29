@@ -1,0 +1,11 @@
+model,trial,params,pr_auc,roc_auc,fit_seconds
+catboost,2,"{""iterations"": 400, ""learning_rate"": 0.03, ""depth"": 8, ""l2_leaf_reg"": 1.0, ""auto_class_weights"": null, ""border_count"": 254}",0.7882375649276067,0.8510605251110601,60.508946099998866
+catboost,8,"{""iterations"": 400, ""learning_rate"": 0.1, ""depth"": 6, ""l2_leaf_reg"": 10.0, ""auto_class_weights"": null, ""border_count"": 254}",0.7873656491803983,0.8501794251118502,36.06572484999924
+catboost,4,"{""iterations"": 1000, ""learning_rate"": 0.03, ""depth"": 8, ""l2_leaf_reg"": 10.0, ""auto_class_weights"": ""Balanced"", ""border_count"": 128}",0.7871373008025022,0.8505174396779078,154.2200794499986
+catboost,0,"{""iterations"": 600, ""learning_rate"": 0.08, ""depth"": 6, ""l2_leaf_reg"": 3.0, ""auto_class_weights"": null}",0.7861833116706738,0.8494441577033893,64.4395703500013
+catboost,6,"{""iterations"": 700, ""learning_rate"": 0.06, ""depth"": 4, ""l2_leaf_reg"": 1.0, ""auto_class_weights"": ""Balanced"", ""border_count"": 128}",0.7844226657864752,0.8494231764131134,56.47444235000148
+catboost,3,"{""iterations"": 400, ""learning_rate"": 0.03, ""depth"": 4, ""l2_leaf_reg"": 1.0, ""auto_class_weights"": null, ""border_count"": 128}",0.7843782796099903,0.8486996864394121,24.921970649997093
+catboost,1,"{""iterations"": 1000, ""learning_rate"": 0.03, ""depth"": 4, ""l2_leaf_reg"": 10.0, ""auto_class_weights"": ""Balanced"", ""border_count"": 128}",0.7843406193069691,0.8499169464648068,65.96536014999947
+catboost,9,"{""iterations"": 400, ""learning_rate"": 0.1, ""depth"": 6, ""l2_leaf_reg"": 10.0, ""auto_class_weights"": ""Balanced"", ""border_count"": 128}",0.7836430575204772,0.8479852620433543,36.45193214999745
+catboost,7,"{""iterations"": 400, ""learning_rate"": 0.06, ""depth"": 4, ""l2_leaf_reg"": 3.0, ""auto_class_weights"": ""Balanced"", ""border_count"": 254}",0.7817284747078064,0.8482013188876827,27.195287800004735
+catboost,5,"{""iterations"": 700, ""learning_rate"": 0.1, ""depth"": 6, ""l2_leaf_reg"": 1.0, ""auto_class_weights"": null, ""border_count"": 254}",0.7802867733810911,0.8447648220891493,77.82708659999844
