@@ -1,0 +1,3 @@
+fid check: 7,001,619 2025 legs, ids identical
+feature check on 1,980,398 Jan-Nov 2025 rows; differing columns: {'tail_legs_prior_18h': 1325560, 'wx_origin_temp_f': 92, 'wx_origin_dewpt_spread': 92, 'wx_origin_gust_kt': 92, 'wx_origin_precip_in': 92, 'wx_origin_gust_max_3h': 57, 'wx_dest_wind_kt': 9, 'wx_dest_gust_kt': 18}
+VERIFY OK

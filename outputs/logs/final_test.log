@@ -1,0 +1,32 @@
+09:19:33 | INFO    | final_test | test period 2026-01-02 .. 2026-09-30, 1748813 flights, LATE rate 0.2565
+09:39:43 | INFO    | final_test | Majority baseline            seed=0 TEST ROC-AUC=0.5000 PR-AUC=0.2565
+09:39:54 | INFO    | final_test | Majority baseline            seed=1 TEST ROC-AUC=0.5000 PR-AUC=0.2565
+09:40:05 | INFO    | final_test | Majority baseline            seed=2 TEST ROC-AUC=0.5000 PR-AUC=0.2565
+09:40:20 | INFO    | final_test | Decision Tree                seed=0 TEST ROC-AUC=0.8179 PR-AUC=0.7001
+09:40:37 | INFO    | final_test | Decision Tree                seed=1 TEST ROC-AUC=0.8193 PR-AUC=0.7034
+09:40:53 | INFO    | final_test | Decision Tree                seed=2 TEST ROC-AUC=0.8166 PR-AUC=0.6970
+09:41:13 | INFO    | final_test | Logistic Regression (no PCA) seed=0 TEST ROC-AUC=0.7944 PR-AUC=0.6138
+09:41:35 | INFO    | final_test | Logistic Regression (no PCA) seed=1 TEST ROC-AUC=0.7948 PR-AUC=0.6129
+09:42:01 | INFO    | final_test | Logistic Regression (no PCA) seed=2 TEST ROC-AUC=0.7950 PR-AUC=0.6139
+09:42:24 | INFO    | final_test | PCA + Logistic Regression    seed=0 TEST ROC-AUC=0.7926 PR-AUC=0.6107
+09:42:46 | INFO    | final_test | PCA + Logistic Regression    seed=1 TEST ROC-AUC=0.7934 PR-AUC=0.6106
+09:43:08 | INFO    | final_test | PCA + Logistic Regression    seed=2 TEST ROC-AUC=0.7934 PR-AUC=0.6109
+09:46:59 | INFO    | final_test | AdaBoost                     seed=0 TEST ROC-AUC=0.8323 PR-AUC=0.7229
+09:51:18 | INFO    | final_test | AdaBoost                     seed=1 TEST ROC-AUC=0.8326 PR-AUC=0.7235
+09:56:02 | INFO    | final_test | AdaBoost                     seed=2 TEST ROC-AUC=0.8325 PR-AUC=0.7214
+09:57:45 | INFO    | final_test | Gradient Boosting (sklearn)  seed=0 TEST ROC-AUC=0.8448 PR-AUC=0.7440
+09:59:35 | INFO    | final_test | Gradient Boosting (sklearn)  seed=1 TEST ROC-AUC=0.8445 PR-AUC=0.7435
+10:01:12 | INFO    | final_test | Gradient Boosting (sklearn)  seed=2 TEST ROC-AUC=0.8440 PR-AUC=0.7429
+10:01:45 | INFO    | final_test | Random Forest                seed=0 TEST ROC-AUC=0.8404 PR-AUC=0.7379
+10:02:17 | INFO    | final_test | Random Forest                seed=1 TEST ROC-AUC=0.8408 PR-AUC=0.7393
+10:02:51 | INFO    | final_test | Random Forest                seed=2 TEST ROC-AUC=0.8401 PR-AUC=0.7385
+10:03:04 | INFO    | final_test | XGBoost                      seed=0 TEST ROC-AUC=0.8452 PR-AUC=0.7458
+10:03:15 | INFO    | final_test | XGBoost                      seed=1 TEST ROC-AUC=0.8448 PR-AUC=0.7462
+10:03:28 | INFO    | final_test | XGBoost                      seed=2 TEST ROC-AUC=0.8448 PR-AUC=0.7459
+10:04:08 | INFO    | final_test | LightGBM                     seed=0 TEST ROC-AUC=0.8466 PR-AUC=0.7467
+10:04:46 | INFO    | final_test | LightGBM                     seed=1 TEST ROC-AUC=0.8460 PR-AUC=0.7466
+10:05:24 | INFO    | final_test | LightGBM                     seed=2 TEST ROC-AUC=0.8456 PR-AUC=0.7456
+10:05:37 | INFO    | final_test | CatBoost                     seed=0 TEST ROC-AUC=0.8456 PR-AUC=0.7453
+10:05:49 | INFO    | final_test | CatBoost                     seed=1 TEST ROC-AUC=0.8453 PR-AUC=0.7456
+10:06:01 | INFO    | final_test | CatBoost                     seed=2 TEST ROC-AUC=0.8453 PR-AUC=0.7453
+10:08:41 | INFO    | final_test | FINAL lightgbm: ROC-AUC=0.8519 PR-AUC=0.7562 (threshold 0.310: precision=0.653 recall=0.671)

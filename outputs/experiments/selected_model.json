@@ -1,0 +1,31 @@
+{
+  "model": "lightgbm",
+  "model_name": "LightGBM",
+  "params": {
+    "n_estimators": 800,
+    "learning_rate": 0.02,
+    "num_leaves": 31,
+    "min_child_samples": 200,
+    "subsample": 0.7,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.5,
+    "reg_lambda": 5.0,
+    "is_unbalance": false,
+    "cat_smooth": 10
+  },
+  "validation_pr_auc": 0.7055364386984778,
+  "validation_roc_auc": 0.837871911665828,
+  "paired_pr_wins": {
+    "adaboost": "12/12",
+    "catboost": "10/12",
+    "decision_tree": "12/12",
+    "gradient_boosting": "12/12",
+    "logreg": "12/12",
+    "pca_logreg": "12/12",
+    "random_forest": "12/12",
+    "xgboost": "9/12"
+  },
+  "rule": "v2: max mean validation PR-AUC over 12 fold-seed runs, confirmed by paired comparison",
+  "selected_utc": "2026-11-27T02:22:43+00:00",
+  "sha256": "03ee632d4fcf604f8141bb917aa2097944bfe74c2a2a506f3e188e6dab514458"
+}

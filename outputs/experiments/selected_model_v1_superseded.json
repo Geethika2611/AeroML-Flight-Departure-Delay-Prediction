@@ -1,0 +1,25 @@
+{
+  "model": "gradient_boosting",
+  "model_name": "Gradient Boosting (sklearn)",
+  "params": {
+    "n_estimators": 200,
+    "learning_rate": 0.1,
+    "max_depth": 4,
+    "subsample": 0.8,
+    "min_samples_leaf": 50,
+    "max_features": null
+  },
+  "validation_pr_auc": 0.7028748092032325,
+  "validation_roc_auc": 0.8363366760555411,
+  "candidates_within_1sd": [
+    "lightgbm",
+    "xgboost",
+    "catboost",
+    "gradient_boosting",
+    "random_forest",
+    "adaboost"
+  ],
+  "rule": "max mean validation PR-AUC; ties within 1 sd broken by lower sd, then faster fit",
+  "selected_utc": "2026-11-26T19:00:40+00:00",
+  "sha256": "33cfc64be2dce0cad6cbfee396dee4f74f6cea15f91afed49fe9534bf5ab65a0"
+}
