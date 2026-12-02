@@ -195,9 +195,33 @@ python -m scripts.run_final_test               # refuses: the test period has al
 `python -m scripts.run_pipeline --fresh --to tests` (download + build + EDA + tests, ≈ 1.5 h) for a meaningful
 test run.
 
+### User interface
+
+```bash
+streamlit run app/app.py                       # opens http://localhost:8501
+```
+
+A Streamlit app on top of the final model. **It runs straight after cloning.** When the pipeline outputs are missing,
+it uses the committed demo bundle in `app/demo/` (about 20 MB). The bundle holds the final model and the last 28
+days of feature rows (3–30 Sep 2026) together with their stored test predictions. Once the full pipeline has run,
+the app uses `outputs/models/final_lightgbm.joblib`, `data/processed/features_T2h.parquet` and the stored
+predictions for the whole 2026 test period instead. `python -m scripts.build_app_demo` rebuilds the bundle from
+those files. `app/requirements.txt` holds the app's own smaller dependency list, which is used for hosting. It has
+three tabs:
+
+* **Predict a flight**: enter the date, time, airline and route of any flight from the 10 hubs, plus what you know
+  2 hours before departure: how late the incoming plane is, how busy the airport is, and the weather. You get the
+  LATE probability, the decision at the validation-chosen threshold (0.31) and a SHAP explanation. Inputs you leave
+  as "Don't know" are filled with typical values from the last 28 days of data. This is a what-if tool, because the
+  app has no live data feeds.
+* **Check a past flight (2026)**: pick a real test-period flight to see the model's stored prediction next to what
+  actually happened, with the same explanation.
+* **How this works**: a short description of the model and how to read the results.
+
 ## 8. Repository layout
 
 ```
+app/                        Streamlit user interface (app.py) and its prediction helpers (predictor.py)
 config/config.yaml          all settings (dates, folds, caps, seeds, checkpoints)
 data/                       raw/ (downloads, not committed), processed/ (parquet, not committed), README
 docs/assignment/            the assignment brief

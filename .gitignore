@@ -37,3 +37,6 @@ run_log*.txt
 
 # files shared privately with the team (not part of the repository)
 share/
+
+# the Streamlit app's small demo bundle (scripts/build_app_demo.py) is committed
+!app/demo/final_lightgbm.joblib
