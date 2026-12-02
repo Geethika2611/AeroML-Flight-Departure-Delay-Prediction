@@ -2,6 +2,10 @@
 
 Repository: https://github.com/Geethika2611/AeroML-Flight-Departure-Delay-Prediction
 
+**Live app: https://aeroml-delay-predictor.streamlit.app/** Try the final model in your browser: predict a flight,
+check a real 2026 flight against what actually happened, and see why the model decided as it did. No installation
+needed. See [User interface](#user-interface).
+
 A leakage-audited, reproducible machine-learning study that predicts, **2 hours before scheduled departure**, whether a
 U.S. domestic flight will leave the gate **at least 15 minutes late**. It also measures *how much* of a delay is
 predictable from *which kind* of information, and how predictability changes as departure approaches.
@@ -196,6 +200,12 @@ python -m scripts.run_final_test               # refuses: the test period has al
 test run.
 
 ### User interface
+
+**Online (no installation): https://aeroml-delay-predictor.streamlit.app/** It is hosted free on Streamlit
+Community Cloud and runs on the demo bundle described below. If nobody has opened it for a while, Streamlit puts it
+to sleep. Click *"Yes, get this app back up!"* and it is ready again in about a minute.
+
+Locally:
 
 ```bash
 streamlit run app/app.py                       # opens http://localhost:8501
